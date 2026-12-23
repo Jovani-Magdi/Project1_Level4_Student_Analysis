@@ -1,0 +1,125 @@
+id,name,age,score,city
+51,Charlie,,91,
+16,Omar,20.0, ,Alexandria
+37,Omar,22.0,94,Tanta
+87,Omar,19.0,88,
+82,  omar ,22.0,94,
+27,Grace,21.0,64,Mansoura
+36,Omar,19.0,88,Luxor
+12,  bob ,21.0,85, TANTA  
+99,Mona,19.0,72,Tanta
+67,Alice,22.0, ,Aswan
+97,Omar,,,
+96,Hany,,94,Tanta
+9,Alice,,72,Luxor
+65,Frank,22.0,88,
+69,Salma,22.0,72,Luxor
+65,Frank,22.0,88,
+34,Hany,19.0,55,Alexandria
+11,Frank,19.0,64,Luxor
+81,Karim,21.0,55,Cairo
+66,Karim,19.0,,Alexandria
+92,Hany,23.0,97,Alexandria
+6,  omar ,19.0,94, MANSOURA  
+24,Grace,21.0,,
+58,Omar,20.0,55,Alexandria
+99,  mona ,19.0,72, TANTA  
+33,  frank ,20.0,72,
+79,Diana,21.0,78,Cairo
+1,Mona,19.0,55,Tanta
+76,Alice,22.0,81,
+41,Hany,19.0, ,Tanta
+82,Omar,22.0,94,
+52,Charlie,21.0,94,Luxor
+13,Alice,,91,
+64,Diana,19.0,64,Luxor
+88,Frank,21.0,78,Aswan
+54,Karim,21.0,88,Aswan
+68,Bob,20.0,78,Mansoura
+77,Eve,22.0, ,
+60,Bob,19.0,85,Alexandria
+28,Omar,,85,Mansoura
+39,Mona,23.0,81,Aswan
+7,Karim,, ,
+3,Mona,,94,Alexandria
+100,Bob,19.0, ,
+38,Salma,,55,Alexandria
+12,Bob,21.0,85,Tanta
+37,Omar,22.0,94,Tanta
+8,Grace,20.0,91,Tanta
+55,  hany ,23.0,91, ALEXANDRIA  
+62,Diana,23.0,72,
+78,Mona,,91,Giza
+44,Mona,23.0,97,Mansoura
+63,Diana,,91,Luxor
+33,Frank,20.0,72,
+42,Salma,,72,
+82,Omar,22.0,94,
+73,Bob,,78,Giza
+50,Bob,,94,Giza
+74,Grace,22.0,91,Mansoura
+78,Mona,,91,Giza
+18,Bob,,78,Alexandria
+22,Omar,,72,
+92,Hany,23.0,97,Alexandria
+25,Diana,,85,Cairo
+83,Charlie,19.0,94,Alexandria
+1,  mona ,19.0,55, TANTA  
+30,Charlie,21.0,72,Mansoura
+20,Charlie,21.0,85,Mansoura
+45,Charlie,21.0,72,
+59,Karim,,55,Mansoura
+26,Diana,,55,Aswan
+29,Mona,22.0,88,
+61,Salma,20.0,81,
+34,Hany,19.0,55,Alexandria
+49,Omar,19.0,64,
+93,Bob,23.0,78,
+94,Eve,20.0,85,Alexandria
+35,Charlie,,72,Luxor
+17,  alice ,,78, TANTA  
+84,Charlie,19.0,97,Alexandria
+43,Bob,,,Tanta
+85,Mona,,78,Luxor
+4,Omar,22.0,55,Cairo
+90,Mona,,81,
+23,Karim,20.0,72,
+34,  hany ,19.0,55, ALEXANDRIA  
+31,Karim,23.0,94,Tanta
+63,Diana,,91,Luxor
+80,Omar,,94,Cairo
+53,Diana,23.0, ,Mansoura
+36,  omar ,19.0,88, LUXOR  
+98,Alice,,94,Tanta
+14,Bob,22.0,64,
+86,Bob,23.0,78,Cairo
+32,Karim,23.0,88,Luxor
+88,Frank,21.0,78,Aswan
+27,Grace,21.0,64,Mansoura
+46,Salma,19.0,97,Aswan
+35,Charlie,,72,Luxor
+47,Hany,19.0,64,Aswan
+40,Bob,21.0,88,Giza
+6,Omar,19.0,94,Mansoura
+17,Alice,,78,Tanta
+56,Diana,20.0,64,Aswan
+19,Grace,21.0,91,Aswan
+43,  bob ,,, TANTA  
+75,Grace,19.0,72,Luxor
+48,Eve,20.0,55,Mansoura
+44,Mona,23.0,97,Mansoura
+5,Bob,20.0,78,
+70,Charlie,21.0,91,Mansoura
+20,Charlie,21.0,85,Mansoura
+89,Diana,21.0,88,Giza
+7,  karim ,, ,
+10,Frank,21.0,72,Mansoura
+15,Eve,,,Aswan
+2,Diana,20.0,72,Alexandria
+72,Alice,,94,Cairo
+55,Hany,23.0,91,Alexandria
+91,Frank,,64,Cairo
+71,Bob,22.0,94,Alexandria
+57,Alice,23.0,94,Mansoura
+95,Diana,21.0,81,Giza
+21,Mona,21.0, ,Alexandria
